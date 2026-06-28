@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WINECLUB — A Comunidade que Transforma Corpos e Mentes</title>
+  <meta name="description" content="Entre para a WINECLUB: comunidade de emagrecimento, hipertrofia e desafios diários. Irmãos guerreiros no mesmo propósito. Transforme seu corpo e sua vida." />
+  <meta name="keywords" content="emagrecimento, hipertrofia, comunidade fitness, desafios diários, transformação corporal, WINECLUB" />
+  <meta name="author" content="WINECLUB" />
+  <meta property="og:title" content="WINECLUB — A Comunidade que Transforma" />
+  <meta property="og:description" content="Método comprovado de emagrecimento e hipertrofia. Desafios diários, suporte da família WINECLUB." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <svg class="logo-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="40" height="40" rx="10" fill="url(#logoGrad)"/>
+          <path d="M10 14L15 26L20 18L25 26L30 14" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M12 28H28" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40">
+              <stop offset="0%" stop-color="#8B1A4A"/>
+              <stop offset="100%" stop-color="#5C0E32"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">WINE<span class="logo-highlight">CLUB</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#metodo">Método</a></li>
+        <li><a href="#beneficios">Benefícios</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#desafios">Desafios</a></li>
+        <li><a href="#planos">Planos</a></li>
+      </ul>
+      <a href="#planos" class="nav-cta">ENTRAR AGORA</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="hero-content">
+      <div class="hero-badge fade-up">
+        <span class="badge-pulse"></span>
+        <span>+2.500 guerreiros já transformaram suas vidas</span>
+      </div>
+      <h1 class="hero-title fade-up delay-1">
+        Sua transformação<br/>
+        <span class="gradient-text">começa aqui.</span>
+      </h1>
+      <p class="hero-subtitle fade-up delay-2">
+        A <strong>WINECLUB</strong> é mais que uma comunidade — é uma família de guerreiros
+        unidos pelo mesmo propósito: <em>emagrecer, ganhar massa</em> e viver no limite.
+        Desafios diários, suporte real, resultados de verdade.
+      </p>
+      <div class="hero-cta-group fade-up delay-3">
+        <a href="#planos" class="btn btn-primary" id="heroCta">
+          <span>QUERO FAZER PARTE</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#metodo" class="btn btn-ghost" id="heroLearnMore">
+          <span>Conhecer o método</span>
+        </a>
+      </div>
+      <div class="hero-stats fade-up delay-4">
+        <div class="stat-item">
+          <span class="stat-number" data-count="2500">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Membros ativos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="15000">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Kg eliminados</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="365">0</span>
+          <span class="stat-label">Dias de desafios</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF TICKER -->
+  <section class="ticker-section">
+    <div class="ticker-wrapper">
+      <div class="ticker-content" id="tickerContent">
+        <span class="ticker-item"><span class="ticker-dot"></span> João perdeu 22kg em 3 meses</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Maria ganhou 8kg de massa magra</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> +150 membros entraram esta semana</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Desafio de Junho: 89% de conclusão</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Rafael eliminou 15kg em 60 dias</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Família WINECLUB cresce todo dia</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Ana definiu o shape dos sonhos</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> João perdeu 22kg em 3 meses</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Maria ganhou 8kg de massa magra</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> +150 membros entraram esta semana</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Desafio de Junho: 89% de conclusão</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Rafael eliminou 15kg em 60 dias</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Família WINECLUB cresce todo dia</span>
+        <span class="ticker-item"><span class="ticker-dot"></span> Ana definiu o shape dos sonhos</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MÉTODO -->
+  <section id="metodo" class="section method-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag fade-up">NOSSO MÉTODO</span>
+        <h2 class="section-title fade-up delay-1">
+          O sistema que <span class="gradient-text">funciona de verdade</span>
+        </h2>
+        <p class="section-desc fade-up delay-2">
+          Não é dieta maluca. Não é treino impossível. É um método testado e aprovado
+          por milhares de guerreiros que decidiram mudar de vida.
+        </p>
+      </div>
+
+      <div class="method-grid">
+        <div class="method-card fade-up">
+          <div class="method-card-inner">
+            <div class="method-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="4" fill="currentColor" stroke="none"/><path d="M24 8v8M24 32v8M8 24h8M32 24h8" stroke-linecap="round"/></svg>
+            </div>
+            <div class="method-step">01</div>
+            <h3>Plano Personalizado</h3>
+            <p>Receba um plano alimentar e de treino adaptado ao <strong>seu corpo</strong>, seus objetivos e sua rotina. Nada genérico.</p>
+          </div>
+        </div>
+
+        <div class="method-card fade-up delay-1">
+          <div class="method-card-inner">
+            <div class="method-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 4L28 16H40L30 24L34 36L24 28L14 36L18 24L8 16H20L24 4Z" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="method-step">02</div>
+            <h3>Desafios Diários</h3>
+            <p>Todo dia um novo desafio para te manter <strong>no foco</strong>. Micro-metas que geram macro-resultados.</p>
+          </div>
+        </div>
+
+        <div class="method-card fade-up delay-2">
+          <div class="method-card-inner">
+            <div class="method-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 20a7 7 0 1 1 14 0" /><circle cx="24" cy="14" r="5"/><path d="M10 38c0-7.732 6.268-14 14-14s14 6.268 14 14" stroke-linecap="round"/><path d="M30 32a4 4 0 1 1 8 0" /><circle cx="34" cy="28" r="3"/></svg>
+            </div>
+            <div class="method-step">03</div>
+            <h3>Comunidade Ativa</h3>
+            <p>Grupo exclusivo com irmãos guerreiros. <strong>Suporte 24h</strong>, motivação constante e accountability real.</p>
+          </div>
+        </div>
+
+        <div class="method-card fade-up delay-3">
+          <div class="method-card-inner">
+            <div class="method-icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 6v4M24 38v4M6 24h4M38 24h4"/><circle cx="24" cy="24" r="14"/><polyline points="18,24 22,28 30,20" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></svg>
+            </div>
+            <div class="method-step">04</div>
+            <h3>Resultados Reais</h3>
+            <p>Acompanhamento semanal com métricas. <strong>Veja sua evolução</strong> acontecendo semana após semana.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSFORMAÇÃO / BENEFÍCIOS -->
+  <section id="beneficios" class="section benefits-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag fade-up">POR QUE A WINECLUB?</span>
+        <h2 class="section-title fade-up delay-1">
+          Tudo que você precisa.<br/><span class="gradient-text">Num só lugar.</span>
+        </h2>
+      </div>
+
+      <div class="benefits-showcase">
+        <div class="benefit-row fade-up">
+          <div class="benefit-visual">
+            <div class="benefit-icon-wrapper">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M32 8C18 8 10 20 10 32c0 14 10 24 22 24s22-10 22-24C54 20 46 8 32 8Z"/><path d="M22 30l6 6 14-14" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="benefit-number">01</span>
+          </div>
+          <div class="benefit-content">
+            <h3>Emagrecimento Inteligente</h3>
+            <p>Protocolo baseado em ciência, sem passar fome. Aprenda a comer de forma estratégica e queime gordura enquanto vive sua vida normal. Resultados a partir da primeira semana.</p>
+            <ul class="benefit-list">
+              <li>Déficit calórico personalizado</li>
+              <li>Cardápio flexível e saboroso</li>
+              <li>Sem cortar grupos alimentares</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="benefit-row reverse fade-up">
+          <div class="benefit-visual">
+            <div class="benefit-icon-wrapper">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 44V32l-6-8h36l-6 8v12" stroke-linecap="round" stroke-linejoin="round"/><rect x="16" y="44" width="32" height="4" rx="2"/><path d="M32 32v-16M28 20l4-4 4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="benefit-number">02</span>
+          </div>
+          <div class="benefit-content">
+            <h3>Hipertrofia Progressiva</h3>
+            <p>Treinos otimizados para ganho de massa muscular. Do iniciante ao avançado, cada treino é uma oportunidade de evolução. Shape de guerreiro garantido.</p>
+            <ul class="benefit-list">
+              <li>Treinos para casa e academia</li>
+              <li>Progressão de carga inteligente</li>
+              <li>Vídeos explicativos de cada exercício</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="benefit-row fade-up">
+          <div class="benefit-visual">
+            <div class="benefit-icon-wrapper">
+              <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M32 8l6 12h14l-11 8 4 14-13-10-13 10 4-14-11-8h14l6-12Z" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="benefit-number">03</span>
+          </div>
+          <div class="benefit-content">
+            <h3>Desafios que Transformam</h3>
+            <p>Desafios diários e mensais que criam disciplina de verdade. Ranking, premiações e reconhecimento. Aqui, cada dia conta — e cada esforço é celebrado pela família.</p>
+            <ul class="benefit-list">
+              <li>Desafio diário de hábitos</li>
+              <li>Desafio mensal com premiação</li>
+              <li>Ranking e badges exclusivos</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" class="section testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag fade-up">DEPOIMENTOS</span>
+        <h2 class="section-title fade-up delay-1">
+          Quem entra, <span class="gradient-text">não quer sair.</span>
+        </h2>
+        <p class="section-desc fade-up delay-2">
+          Histórias reais de guerreiros que decidiram mudar de vida com a WINECLUB.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-up" id="testimonial1">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+          </div>
+          <p class="testimonial-text">"Entrei na WINECLUB sem acreditar muito. Em 3 meses perdi 18kg e ganhei uma família. Os desafios diários me mantiveram focado como nunca antes. Melhor decisão da minha vida!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">CM</div>
+            <div>
+              <strong>Carlos M.</strong>
+              <span>Perdeu 18kg em 90 dias</span>
+            </div>
+          </div>
+          <div class="testimonial-badge">
+            <svg viewBox="0 0 16 16" fill="currentColor" width="12" height="12"><path d="M8 0l2 5h5l-4 3 1.5 5L8 10l-4.5 3L5 8 1 5h5L8 0z"/></svg>
+            Top Guerreiro
+          </div>
+        </div>
+
+        <div class="testimonial-card featured fade-up delay-1" id="testimonial2">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+          </div>
+          <p class="testimonial-text">"A comunidade é absurda! Sempre tem alguém pra ajudar, motivar e cobrar. Perdi 12kg, ganhei massa e hoje me sinto a melhor versão de mim. WINECLUB é família de verdade!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JR</div>
+            <div>
+              <strong>Juliana R.</strong>
+              <span>Transformação completa em 4 meses</span>
+            </div>
+          </div>
+          <div class="testimonial-badge">
+            <svg viewBox="0 0 16 16" fill="currentColor" width="12" height="12"><path d="M8 1L6 5.5 1 6l3.5 3.5L3.5 15 8 12l4.5 3-1-5.5L15 6l-5-.5L8 1z"/></svg>
+            Membro VIP
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up delay-2" id="testimonial3">
+          <div class="testimonial-stars">
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+            <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27 5.23 15.71l.91-5.32L2.27 6.62l5.34-.78L10 1z"/></svg>
+          </div>
+          <p class="testimonial-text">"Os desafios mensais são viciantes! Cada meta batida te dá uma energia absurda. Ganhei 6kg de massa magra e defini meu shape. A competição saudável entre os irmãos é o diferencial."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">PH</div>
+            <div>
+              <strong>Pedro H.</strong>
+              <span>+6kg de massa magra</span>
+            </div>
+          </div>
+          <div class="testimonial-badge">
+            <svg viewBox="0 0 16 16" fill="currentColor" width="12" height="12"><path d="M13 1L8 6 3 1 1 3l5 5-5 5 2 2 5-5 5 5 2-2-5-5 5-5-2-2z"/></svg>
+            Desafiante Elite
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESAFIOS -->
+  <section id="desafios" class="section challenges-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag fade-up">DESAFIOS</span>
+        <h2 class="section-title fade-up delay-1">
+          Cada dia é uma <span class="gradient-text">batalha vencida.</span>
+        </h2>
+        <p class="section-desc fade-up delay-2">
+          Na WINECLUB, você nunca treina sozinho. Desafios diários e mensais que
+          criam guerreiros disciplinados.
+        </p>
+      </div>
+
+      <div class="challenges-showcase">
+        <div class="challenge-card daily fade-up" id="challengeDaily">
+          <div class="challenge-header">
+            <span class="challenge-type">DIÁRIO</span>
+            <span class="challenge-live">
+              <span class="live-dot"></span> AO VIVO
+            </span>
+          </div>
+          <div class="challenge-icon-svg">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M24 4v8M4 24h8M36 24h8M10 10l6 6M32 10l-6 6"/><circle cx="24" cy="28" r="12"/><path d="M24 22v8l4 4" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Desafio do Dia</h3>
+          <p>Missões diárias que constroem disciplina. Treino, alimentação, hidratação e mindset — tudo trackado.</p>
+          <div class="challenge-progress">
+            <div class="progress-bar">
+              <div class="progress-fill" data-progress="78"></div>
+            </div>
+            <span>78% dos guerreiros completaram hoje</span>
+          </div>
+          <div class="challenge-tasks">
+            <div class="task-item completed">
+              <span class="task-check">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="10" height="10"><polyline points="3,8 7,12 13,4"/></svg>
+              </span>
+              <span>Beber 3L de água</span>
+            </div>
+            <div class="task-item completed">
+              <span class="task-check">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="10" height="10"><polyline points="3,8 7,12 13,4"/></svg>
+              </span>
+              <span>Treino de 45min</span>
+            </div>
+            <div class="task-item">
+              <span class="task-check"></span>
+              <span>Postar check-in no grupo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="challenge-card monthly fade-up delay-1" id="challengeMonthly">
+          <div class="challenge-header">
+            <span class="challenge-type">MENSAL</span>
+            <span class="challenge-timer" id="challengeTimer">
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" width="14" height="14"><circle cx="8" cy="8" r="6"/><path d="M8 4v4l3 2" stroke-linecap="round"/></svg>
+              <span id="timerValue">12d 08h 32m</span>
+            </span>
+          </div>
+          <div class="challenge-icon-svg">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 16h20l-3 8h-14l-3-8Z"/><path d="M17 24v12c0 2 3 4 7 4s7-2 7-4V24"/><path d="M20 16V10c0-2 2-4 4-4s4 2 4 4v6"/><circle cx="24" cy="32" r="2" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <h3>Desafio de Julho</h3>
+          <p>Operação Shape de Verão! 30 dias de dedicação total com premiação para os Top 10 guerreiros.</p>
+          <div class="challenge-leaderboard">
+            <div class="leader-item gold">
+              <span class="leader-pos">1°</span>
+              <span class="leader-name">@guerreiro_fit</span>
+              <span class="leader-pts">2.840 pts</span>
+            </div>
+            <div class="leader-item silver">
+              <span class="leader-pos">2°</span>
+              <span class="leader-name">@iron_julia</span>
+              <span class="leader-pts">2.650 pts</span>
+            </div>
+            <div class="leader-item bronze">
+              <span class="leader-pos">3°</span>
+              <span class="leader-name">@beast_mode</span>
+              <span class="leader-pts">2.510 pts</span>
+            </div>
+          </div>
+          <div class="challenge-prize">
+            <svg viewBox="0 0 16 16" fill="currentColor" width="14" height="14"><path d="M8 0l2 5h5l-4 3.5 1.5 5.5L8 11l-4.5 3 1.5-5.5L1 5h5L8 0z"/></svg>
+            Premiação: Kit WINECLUB + 1 mês grátis
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- URGÊNCIA / FOMO -->
+  <section class="section urgency-section">
+    <div class="container">
+      <div class="urgency-card fade-up">
+        <div class="urgency-bg-text">WINECLUB</div>
+        <div class="urgency-content">
+          <h2 class="urgency-title">
+            Ficar de fora é <span class="gradient-text">perder tudo.</span>
+          </h2>
+          <p class="urgency-text">
+            Enquanto você pensa, outros guerreiros estão evoluindo. Cada dia sem a WINECLUB
+            é um dia de resultado perdido. A família te espera — mas as vagas com desconto
+            <strong>são limitadas.</strong>
+          </p>
+          <div class="urgency-counters">
+            <div class="counter-item">
+              <span class="counter-number" id="vagasCounter">37</span>
+              <span class="counter-label">Vagas restantes com desconto</span>
+            </div>
+            <div class="counter-item">
+              <span class="counter-number" id="onlineCounter">142</span>
+              <span class="counter-label">Pessoas vendo esta página agora</span>
+            </div>
+          </div>
+          <a href="#planos" class="btn btn-primary btn-large" id="urgencyCta">
+            GARANTIR MINHA VAGA AGORA
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANOS -->
+  <section id="planos" class="section pricing-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag fade-up">PLANOS</span>
+        <h2 class="section-title fade-up delay-1">
+          Escolha seu <span class="gradient-text">plano de batalha.</span>
+        </h2>
+        <p class="section-desc fade-up delay-2">
+          Investimento menor que um lanche por dia para transformar sua vida inteira.
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Plano Mensal -->
+        <div class="pricing-card fade-up" id="planMonthly">
+          <div class="pricing-header">
+            <h3>Guerreiro</h3>
+            <span class="pricing-period">Mensal</span>
+          </div>
+          <div class="pricing-price">
+            <span class="price-currency">R$</span>
+            <span class="price-value">49</span>
+            <span class="price-cents">,90</span>
+            <span class="price-period">/mês</span>
+          </div>
+          <ul class="pricing-features">
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Acesso à comunidade</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Desafios diários</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Plano de treino básico</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Grupo exclusivo</li>
+            <li class="disabled"><span class="feature-x"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M4 4l8 8M12 4l-8 8"/></svg></span> Consultoria individual</li>
+            <li class="disabled"><span class="feature-x"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M4 4l8 8M12 4l-8 8"/></svg></span> Desafios mensais VIP</li>
+          </ul>
+          <a href="#" class="btn btn-outline btn-block" id="btnGuerreiro">COMEÇAR AGORA</a>
+        </div>
+
+        <!-- Plano Trimestral -->
+        <div class="pricing-card featured fade-up delay-1" id="planQuarterly">
+          <div class="pricing-badge">MAIS POPULAR</div>
+          <div class="pricing-header">
+            <h3>Guerreiro Elite</h3>
+            <span class="pricing-period">Trimestral</span>
+          </div>
+          <div class="pricing-price">
+            <span class="price-old">R$ 149,70</span>
+            <span class="price-currency">R$</span>
+            <span class="price-value">97</span>
+            <span class="price-cents">,00</span>
+            <span class="price-period">/trimestre</span>
+          </div>
+          <div class="pricing-save">Economize R$ 52,70</div>
+          <ul class="pricing-features">
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Tudo do plano Guerreiro</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Desafios mensais VIP</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Plano alimentar completo</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Consultoria em grupo</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Badges e ranking</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Acesso ao app exclusivo</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-block" id="btnElite">QUERO SER ELITE</a>
+        </div>
+
+        <!-- Plano Anual -->
+        <div class="pricing-card fade-up delay-2" id="planAnnual">
+          <div class="pricing-header">
+            <h3>Guerreiro Lendário</h3>
+            <span class="pricing-period">Anual</span>
+          </div>
+          <div class="pricing-price">
+            <span class="price-old">R$ 598,80</span>
+            <span class="price-currency">R$</span>
+            <span class="price-value">297</span>
+            <span class="price-cents">,00</span>
+            <span class="price-period">/ano</span>
+          </div>
+          <div class="pricing-save">Economize R$ 301,80</div>
+          <ul class="pricing-features">
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Tudo do plano Elite</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Consultoria individual mensal</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Acesso vitalício ao conteúdo</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Camiseta exclusiva WINECLUB</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Prioridade em eventos</li>
+            <li><span class="feature-check"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" width="12" height="12"><polyline points="3,8 7,12 13,4"/></svg></span> Mentoria com fundadores</li>
+          </ul>
+          <a href="#" class="btn btn-outline btn-block" id="btnLendario">VIRAR LENDA</a>
+        </div>
+      </div>
+
+      <div class="pricing-guarantee fade-up">
+        <div class="guarantee-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" width="48" height="48"><path d="M24 4L6 12v12c0 11.1 7.8 21.5 18 24 10.2-2.5 18-12.9 18-24V12L24 4Z"/><polyline points="16,24 22,30 32,18" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="guarantee-text">
+          <strong>Garantia incondicional de 7 dias.</strong>
+          Se não ficar satisfeito, devolvemos 100% do seu investimento. Sem perguntas.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section faq-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag fade-up">FAQ</span>
+        <h2 class="section-title fade-up delay-1">
+          Perguntas <span class="gradient-text">frequentes</span>
+        </h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item fade-up" id="faq1">
+          <button class="faq-question">
+            <span>Funciona para quem nunca treinou?</span>
+            <span class="faq-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Com certeza! A WINECLUB foi feita para todos os níveis. Temos treinos do iniciante absoluto ao avançado. Nossos guerreiros te guiam em cada passo.</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-up delay-1" id="faq2">
+          <button class="faq-question">
+            <span>Preciso de academia?</span>
+            <span class="faq-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Não! Temos treinos para casa e para academia. Você escolhe o que funciona melhor pra você. O importante é começar.</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-up delay-2" id="faq3">
+          <button class="faq-question">
+            <span>Quanto tempo até ver resultados?</span>
+            <span class="faq-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>A maioria dos membros já sente diferença na primeira semana. Resultados visíveis começam entre 2-4 semanas. Com os desafios diários, a consistência vem naturalmente.</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-up delay-3" id="faq4">
+          <button class="faq-question">
+            <span>E se eu não gostar?</span>
+            <span class="faq-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Você tem 7 dias de garantia incondicional. Se por qualquer motivo não curtir, devolvemos 100% do valor. Mas spoiler: ninguém sai.</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-up delay-4" id="faq5">
+          <button class="faq-question">
+            <span>Como funciona a comunidade?</span>
+            <span class="faq-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Temos um grupo exclusivo onde os membros compartilham progresso, dúvidas e motivação. Além disso, lives semanais, conteúdos exclusivos e eventos presenciais.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="section final-cta-section">
+    <div class="container">
+      <div class="final-cta-content fade-up">
+        <div class="final-logo">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" width="60" height="60">
+            <rect width="60" height="60" rx="14" fill="url(#finalLogoGrad)"/>
+            <path d="M15 21L22 39L30 27L38 39L45 21" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 42H42" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="finalLogoGrad" x1="0" y1="0" x2="60" y2="60">
+                <stop offset="0%" stop-color="#8B1A4A"/>
+                <stop offset="100%" stop-color="#5C0E32"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <h2 class="final-title">
+          A família está<br/>esperando por você.
+        </h2>
+        <p class="final-text">
+          Não espere a segunda-feira. Não espere o mês que vem. O melhor momento
+          para começar era ontem. O segundo melhor é <strong>agora</strong>.
+        </p>
+        <a href="#planos" class="btn btn-primary btn-large" id="finalCta">
+          <span>ENTRAR PARA A WINECLUB</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <p class="final-small">Vagas limitadas · Garantia de 7 dias · Cancele quando quiser</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" width="28" height="28">
+            <rect width="32" height="32" rx="8" fill="url(#footerLogoGrad)"/>
+            <path d="M8 11L12 21L16 15L20 21L24 11" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="footerLogoGrad" x1="0" y1="0" x2="32" y2="32">
+                <stop offset="0%" stop-color="#8B1A4A"/>
+                <stop offset="100%" stop-color="#5C0E32"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="logo-text">WINE<span class="logo-highlight">CLUB</span></span>
+          <p class="footer-tagline">Irmãos guerreiros. Uma família. Um propósito.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">Termos de Uso</a>
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Contato</a>
+        </div>
+        <p class="footer-copy">© 2026 WINECLUB. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CTA (Mobile) -->
+  <div class="floating-cta" id="floatingCta">
+    <a href="#planos" class="btn btn-primary">
+      GARANTIR MINHA VAGA
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
